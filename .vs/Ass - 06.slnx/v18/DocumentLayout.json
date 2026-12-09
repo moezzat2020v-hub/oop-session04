@@ -1,0 +1,266 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Asp.Net\\Ass - 06\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EE77B1EF-B6A0-DA7B-9B5D-4FBD24AA41BB}|Ass - 06.csproj|d:\\asp.net\\ass - 06\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE77B1EF-B6A0-DA7B-9B5D-4FBD24AA41BB}|Ass - 06.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE77B1EF-B6A0-DA7B-9B5D-4FBD24AA41BB}|Ass - 06.csproj|d:\\asp.net\\ass - 06\\deliveryaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE77B1EF-B6A0-DA7B-9B5D-4FBD24AA41BB}|Ass - 06.csproj|solutionrelative:deliveryaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE77B1EF-B6A0-DA7B-9B5D-4FBD24AA41BB}|Ass - 06.csproj|d:\\asp.net\\ass - 06\\deliverycenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE77B1EF-B6A0-DA7B-9B5D-4FBD24AA41BB}|Ass - 06.csproj|solutionrelative:deliverycenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE77B1EF-B6A0-DA7B-9B5D-4FBD24AA41BB}|Ass - 06.csproj|d:\\asp.net\\ass - 06\\deliveryreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE77B1EF-B6A0-DA7B-9B5D-4FBD24AA41BB}|Ass - 06.csproj|solutionrelative:deliveryreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE77B1EF-B6A0-DA7B-9B5D-4FBD24AA41BB}|Ass - 06.csproj|d:\\asp.net\\ass - 06\\expressshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE77B1EF-B6A0-DA7B-9B5D-4FBD24AA41BB}|Ass - 06.csproj|solutionrelative:expressshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE77B1EF-B6A0-DA7B-9B5D-4FBD24AA41BB}|Ass - 06.csproj|d:\\asp.net\\ass - 06\\internationalshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE77B1EF-B6A0-DA7B-9B5D-4FBD24AA41BB}|Ass - 06.csproj|solutionrelative:internationalshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE77B1EF-B6A0-DA7B-9B5D-4FBD24AA41BB}|Ass - 06.csproj|d:\\asp.net\\ass - 06\\standardshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE77B1EF-B6A0-DA7B-9B5D-4FBD24AA41BB}|Ass - 06.csproj|solutionrelative:standardshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE77B1EF-B6A0-DA7B-9B5D-4FBD24AA41BB}|Ass - 06.csproj|d:\\asp.net\\ass - 06\\interface1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE77B1EF-B6A0-DA7B-9B5D-4FBD24AA41BB}|Ass - 06.csproj|solutionrelative:interface1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE77B1EF-B6A0-DA7B-9B5D-4FBD24AA41BB}|Ass - 06.csproj|d:\\asp.net\\ass - 06\\itrackable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE77B1EF-B6A0-DA7B-9B5D-4FBD24AA41BB}|Ass - 06.csproj|solutionrelative:itrackable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE77B1EF-B6A0-DA7B-9B5D-4FBD24AA41BB}|Ass - 06.csproj|d:\\asp.net\\ass - 06\\shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE77B1EF-B6A0-DA7B-9B5D-4FBD24AA41BB}|Ass - 06.csproj|solutionrelative:shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE77B1EF-B6A0-DA7B-9B5D-4FBD24AA41BB}|Ass - 06.csproj|d:\\asp.net\\ass - 06\\priorityinternationalshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE77B1EF-B6A0-DA7B-9B5D-4FBD24AA41BB}|Ass - 06.csproj|solutionrelative:priorityinternationalshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE77B1EF-B6A0-DA7B-9B5D-4FBD24AA41BB}|Ass - 06.csproj|d:\\asp.net\\ass - 06\\completedshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE77B1EF-B6A0-DA7B-9B5D-4FBD24AA41BB}|Ass - 06.csproj|solutionrelative:completedshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE77B1EF-B6A0-DA7B-9B5D-4FBD24AA41BB}|Ass - 06.csproj|d:\\asp.net\\ass - 06\\driver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE77B1EF-B6A0-DA7B-9B5D-4FBD24AA41BB}|Ass - 06.csproj|solutionrelative:driver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE77B1EF-B6A0-DA7B-9B5D-4FBD24AA41BB}|Ass - 06.csproj|d:\\asp.net\\ass - 06\\deliveryhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE77B1EF-B6A0-DA7B-9B5D-4FBD24AA41BB}|Ass - 06.csproj|solutionrelative:deliveryhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Asp.Net\\Ass - 06\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Asp.Net\\Ass - 06\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAUwA4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T12:32:02.543Z",
+              "IsPinned": true,
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DeliveryReport.cs",
+              "DocumentMoniker": "D:\\Asp.Net\\Ass - 06\\DeliveryReport.cs",
+              "RelativeDocumentMoniker": "DeliveryReport.cs",
+              "ToolTip": "D:\\Asp.Net\\Ass - 06\\DeliveryReport.cs",
+              "RelativeToolTip": "DeliveryReport.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T14:23:24.79Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Interface1.cs",
+              "DocumentMoniker": "D:\\Asp.Net\\Ass - 06\\Interface1.cs",
+              "RelativeDocumentMoniker": "Interface1.cs",
+              "ToolTip": "D:\\Asp.Net\\Ass - 06\\Interface1.cs",
+              "RelativeToolTip": "Interface1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T14:08:19.683Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ITrackable.cs",
+              "DocumentMoniker": "D:\\Asp.Net\\Ass - 06\\ITrackable.cs",
+              "RelativeDocumentMoniker": "ITrackable.cs",
+              "ToolTip": "D:\\Asp.Net\\Ass - 06\\ITrackable.cs",
+              "RelativeToolTip": "ITrackable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T14:02:06.089Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CompletedShipment.cs",
+              "DocumentMoniker": "D:\\Asp.Net\\Ass - 06\\CompletedShipment.cs",
+              "RelativeDocumentMoniker": "CompletedShipment.cs",
+              "ToolTip": "D:\\Asp.Net\\Ass - 06\\CompletedShipment.cs",
+              "RelativeToolTip": "CompletedShipment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T14:33:56.398Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DeliveryHelper.cs",
+              "DocumentMoniker": "D:\\Asp.Net\\Ass - 06\\DeliveryHelper.cs",
+              "RelativeDocumentMoniker": "DeliveryHelper.cs",
+              "ToolTip": "D:\\Asp.Net\\Ass - 06\\DeliveryHelper.cs",
+              "RelativeToolTip": "DeliveryHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T14:28:52.859Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Driver.cs",
+              "DocumentMoniker": "D:\\Asp.Net\\Ass - 06\\Driver.cs",
+              "RelativeDocumentMoniker": "Driver.cs",
+              "ToolTip": "D:\\Asp.Net\\Ass - 06\\Driver.cs",
+              "RelativeToolTip": "Driver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T14:15:48.295Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Shipment.cs",
+              "DocumentMoniker": "D:\\Asp.Net\\Ass - 06\\Shipment.cs",
+              "RelativeDocumentMoniker": "Shipment.cs",
+              "ToolTip": "D:\\Asp.Net\\Ass - 06\\Shipment.cs",
+              "RelativeToolTip": "Shipment.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAkwGIAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T13:54:48.864Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PriorityInternationalShipment.cs",
+              "DocumentMoniker": "D:\\Asp.Net\\Ass - 06\\PriorityInternationalShipment.cs",
+              "RelativeDocumentMoniker": "PriorityInternationalShipment.cs",
+              "ToolTip": "D:\\Asp.Net\\Ass - 06\\PriorityInternationalShipment.cs",
+              "RelativeToolTip": "PriorityInternationalShipment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T13:54:44.505Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DeliveryCenter.cs",
+              "DocumentMoniker": "D:\\Asp.Net\\Ass - 06\\DeliveryCenter.cs",
+              "RelativeDocumentMoniker": "DeliveryCenter.cs",
+              "ToolTip": "D:\\Asp.Net\\Ass - 06\\DeliveryCenter.cs",
+              "RelativeToolTip": "DeliveryCenter.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAAAFsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T13:54:42.281Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DeliveryAddress.cs",
+              "DocumentMoniker": "D:\\Asp.Net\\Ass - 06\\DeliveryAddress.cs",
+              "RelativeDocumentMoniker": "DeliveryAddress.cs",
+              "ToolTip": "D:\\Asp.Net\\Ass - 06\\DeliveryAddress.cs",
+              "RelativeToolTip": "DeliveryAddress.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T13:54:41.414Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StandardShipment.cs",
+              "DocumentMoniker": "D:\\Asp.Net\\Ass - 06\\StandardShipment.cs",
+              "RelativeDocumentMoniker": "StandardShipment.cs",
+              "ToolTip": "D:\\Asp.Net\\Ass - 06\\StandardShipment.cs",
+              "RelativeToolTip": "StandardShipment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T13:52:09.397Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ExpressShipment.cs",
+              "DocumentMoniker": "D:\\Asp.Net\\Ass - 06\\ExpressShipment.cs",
+              "RelativeDocumentMoniker": "ExpressShipment.cs",
+              "ToolTip": "D:\\Asp.Net\\Ass - 06\\ExpressShipment.cs",
+              "RelativeToolTip": "ExpressShipment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T13:51:51.225Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "InternationalShipment.cs",
+              "DocumentMoniker": "D:\\Asp.Net\\Ass - 06\\InternationalShipment.cs",
+              "RelativeDocumentMoniker": "InternationalShipment.cs",
+              "ToolTip": "D:\\Asp.Net\\Ass - 06\\InternationalShipment.cs",
+              "RelativeToolTip": "InternationalShipment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T13:46:36.493Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

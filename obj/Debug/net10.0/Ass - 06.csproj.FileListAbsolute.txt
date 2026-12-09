@@ -1,0 +1,16 @@
+D:\Asp.Net\Ass - 06\bin\Debug\net10.0\Ass - 06.exe
+D:\Asp.Net\Ass - 06\bin\Debug\net10.0\Ass - 06.deps.json
+D:\Asp.Net\Ass - 06\bin\Debug\net10.0\Ass - 06.runtimeconfig.json
+D:\Asp.Net\Ass - 06\bin\Debug\net10.0\Ass - 06.runtimeconfig.dev.json
+D:\Asp.Net\Ass - 06\bin\Debug\net10.0\Ass - 06.dll
+D:\Asp.Net\Ass - 06\bin\Debug\net10.0\Ass - 06.pdb
+D:\Asp.Net\Ass - 06\obj\Debug\net10.0\Ass - 06.GeneratedMSBuildEditorConfig.editorconfig
+D:\Asp.Net\Ass - 06\obj\Debug\net10.0\Ass - 06.AssemblyInfoInputs.cache
+D:\Asp.Net\Ass - 06\obj\Debug\net10.0\Ass - 06.AssemblyInfo.cs
+D:\Asp.Net\Ass - 06\obj\Debug\net10.0\Ass - 06.csproj.CoreCompileInputs.cache
+D:\Asp.Net\Ass - 06\obj\Debug\net10.0\Ass - 06.dll
+D:\Asp.Net\Ass - 06\obj\Debug\net10.0\refint\Ass - 06.dll
+D:\Asp.Net\Ass - 06\obj\Debug\net10.0\Ass - 06.pdb
+D:\Asp.Net\Ass - 06\obj\Debug\net10.0\Ass - 06.genruntimeconfig.cache
+D:\Asp.Net\Ass - 06\obj\Debug\net10.0\ref\Ass - 06.dll
+D:\Asp.Net\Ass - 06\obj\Debug\net10.0\Ass - 06.csproj.Up2Date
